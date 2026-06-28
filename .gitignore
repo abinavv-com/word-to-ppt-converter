@@ -1,0 +1,27 @@
+# Environment / secrets — NEVER commit
+.env
+.env.*
+.env.local
+.env.production
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Vercel
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/
+
+# Generated output
+output/
